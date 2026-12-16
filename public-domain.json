@@ -1,0 +1,45 @@
+{
+  "id": "org.froststream.public-domain",
+  "name": "Cinema de Domínio Público",
+  "version": "1.0.0",
+  "description": "Catálogo demonstrativo com filmes e vídeos de domínio público.",
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "public-domain-movies",
+      "name": "Clássicos livres",
+      "items": [
+        {
+          "id": "night-of-living-dead",
+          "type": "movie",
+          "title": "A Noite dos Mortos-Vivos",
+          "year": 1968,
+          "rating": 7.8,
+          "genres": ["Terror", "Drama"],
+          "poster": "https://image.tmdb.org/t/p/w500/inNUOa9WZGdy5I5IIb4Z3kM0L5B.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/4U9hk4J2k9b8W0V8g4x3w4y5z6A.jpg",
+          "overview": "Um grupo de pessoas tenta sobreviver durante uma noite em que os mortos voltam à vida. Exemplo de item de catálogo para testar a interface.",
+          "cast": ["Duane Jones", "Judith O'Dea"],
+          "streams": [
+            { "name": "Internet Archive (exemplo)", "url": "https://archive.org/download/night_of_the_living_dead/night_of_the_living_dead.mp4", "type": "mp4", "language": "EN" }
+          ]
+        },
+        {
+          "id": "big-buck-bunny",
+          "type": "movie",
+          "title": "Big Buck Bunny",
+          "year": 2008,
+          "rating": 7.0,
+          "genres": ["Animação", "Comédia"],
+          "poster": "https://peach.blender.org/wp-content/uploads/title_anouncement.jpg",
+          "backdrop": "https://peach.blender.org/wp-content/uploads/bbb-splash.png",
+          "overview": "Um coelho gigante e tranquilo tem seu dia perturbado por três pequenos roedores. Curta de animação disponibilizado como demonstração.",
+          "cast": ["Equipe Blender"],
+          "streams": [
+            { "name": "Blender Foundation — MP4", "url": "https://test-videos.co.uk/vids/bigbuckbunny/mp4/h264/720/Big_Buck_Bunny_720_10s_1MB.mp4", "type": "mp4", "language": "EN" }
+          ]
+        }
+      ]
+    }
+  ]
+}

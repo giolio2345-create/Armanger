@@ -1,0 +1,29 @@
+{
+  "id": "org.froststream.trailers",
+  "name": "Trailers de demonstração",
+  "version": "1.0.0",
+  "description": "Exemplos de streams de vídeo de teste.",
+  "catalogs": [{
+    "type": "movie",
+    "id": "trailers",
+    "name": "Vídeos de teste",
+    "items": [{
+      "id": "sample-video",
+      "type": "movie",
+      "title": "Vídeo de demonstração",
+      "year": 2024,
+      "rating": 8.1,
+      "genres": ["Demonstração"],
+      "poster": "https://images.unsplash.com/photo-1489599849927-2ee91?auto=format&fit=crop&w=600&q=80",
+      "backdrop": "https://images.unsplash.com/photo-1489599849927-2ee91?auto=format&fit=crop&w=1600&q=80",
+      "overview": "Item de exemplo para validar o carregamento do manifesto e o player.",
+      "cast": ["Elenco demonstrativo"],
+      "streams": [{
+        "name": "MP4 de teste",
+        "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+        "type": "mp4",
+        "language": "EN"
+      }]
+    }]
+  }]
+}
